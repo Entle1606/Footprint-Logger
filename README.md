@@ -25,3 +25,5 @@ npm install
 npm start   
 
 The "proxy": "http://localhost:5000" in package.json means API calls like fetch('/api/activities') will automatically forward to your Express server — make sure your server runs on port 5000.
+
+testing git
