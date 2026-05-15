@@ -14,3 +14,14 @@ The Carbon Footprint Logger is a project designed to help individuals and organi
    ```bash
    git clone https://github.com/Entle1606/Footprint-Logger.git
    cd Footprint-Logger
+
+
+
+
+To run it, copy the client folder into your project, then:
+
+cd client
+npm install
+npm start   
+
+The "proxy": "http://localhost:5000" in package.json means API calls like fetch('/api/activities') will automatically forward to your Express server — make sure your server runs on port 5000.
